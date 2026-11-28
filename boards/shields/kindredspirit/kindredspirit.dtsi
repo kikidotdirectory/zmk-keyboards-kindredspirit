@@ -44,3 +44,10 @@
             ;
     };
 };
+
+// The thumb keys are wired to P0.09/P0.10 (the Xiao's NFC1/NFC2 back pads).
+// On the nRF52840 these default to NFC antenna mode and don't read as normal
+// pulled-up inputs, so release them for use as GPIOs.
+&uicr {
+    nfct-pins-as-gpios;
+};
