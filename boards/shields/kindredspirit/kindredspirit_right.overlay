@@ -3,3 +3,20 @@
 &default_transform {
     col-offset = <9>;
 };
+
+// Right half: PCB flipped, XIAO on the switch side (back, footprint U1).
+&kscan0 {
+    input-gpios
+        = <&gpio1 12 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW4 pinky   (D7)
+        , <&gpio0 28 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW1 ring    (D2)
+        , <&gpio0  3 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW2 middle  (D1)
+        , <&gpio0  2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW3 index   (D0)
+
+        , <&gpio1 13 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW5 ring    (D8)
+        , <&gpio1 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW6 middle  (D10)
+        , <&gpio1 14 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW7 index   (D9)
+
+        , <&gpio0  9 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW8 thumb   (NFC1)
+        , <&gpio0 10 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>   // SW9 thumb   (NFC2)
+        ;
+};

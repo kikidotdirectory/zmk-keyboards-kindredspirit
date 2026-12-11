@@ -142,7 +142,7 @@ combo_##NAME { \
             flavor = "tap-preferred";
             tapping-term-ms = <160>;
             quick-tap-ms = <100>;
-            bindings = <&mo &kp>, <&kp>;
+            bindings = <&mo>, <&kp>;
         };
         dotcol: dot_colon {
             compatible = "zmk,behavior-mod-morph";
